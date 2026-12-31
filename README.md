@@ -192,3 +192,8 @@ docker run --rm -p 127.0.0.1:8080:8080 mini-pycon-jakarta:preview
 Plus Jakarta Sans includes its SIL Open Font License in theme/static/fonts. The AI-generated illustration in `theme/static/sanca-monas.png` shows a sanca batik (reticulated python) with Monas. The Betawi-inspired palette uses green and yellow with pink accents, drawing on [Jakarta’s city colors](https://www.jakarta.go.id/informasi-kolaborasi). The trim below the illustration echoes the gigi balang ornament. Edit the palette in `theme/static/site.css` and match the colors in `mark.svg` and `gigi-balang.svg` when changing the theme.
 
 The work on this repository is tracked in its [issues](https://github.com/irvan-putra/suguh/issues).
+
+## Roadmap
+
+- [#1 Bring the checker to 100 statements and branches](https://github.com/irvan-putra/suguh/issues/1)
+- [#3 Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/suguh/issues/3)
