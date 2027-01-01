@@ -98,6 +98,20 @@
    "lines": 41.98,
    "lines_covered": 76,
    "lines_total": 181
+  },
+  {
+   "run_id": "53080092055",
+   "run_at": "2027-01-01T03:10:44Z",
+   "statements": 41.98,
+   "statements_covered": 76,
+   "statements_total": 181,
+   "branches": 25.8,
+   "branches_covered": 16,
+   "branches_total": 62,
+   "functions": null,
+   "lines": 41.98,
+   "lines_covered": 76,
+   "lines_total": 181
   }
  ]
 }
