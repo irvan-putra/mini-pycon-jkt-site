@@ -196,4 +196,3 @@ The work on this repository is tracked in its [issues](https://github.com/irvan-
 ## Roadmap
 
 - [#1 Bring the checker to 100 statements and branches](https://github.com/irvan-putra/suguh/issues/1)
-- [#3 Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/suguh/issues/3)
